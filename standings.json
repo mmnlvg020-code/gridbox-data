@@ -319,16 +319,6 @@
       "isDriver": true,
       "teamName": "",
       "nationality": ""
-    },
-    {
-      "position": 33,
-      "name": "Sources:",
-      "points": 0.0,
-      "wins": 0,
-      "category": "WRC",
-      "isDriver": true,
-      "teamName": "",
-      "nationality": ""
     }
   ],
   "WEC": [
@@ -343,7 +333,7 @@
       "nationality": ""
     },
     {
-      "position": 2,
+      "position": 1,
       "name": "Brendon Hartley",
       "points": 115.0,
       "wins": 0,
@@ -353,7 +343,7 @@
       "nationality": ""
     },
     {
-      "position": 3,
+      "position": 1,
       "name": "Ryō Hirakawa",
       "points": 115.0,
       "wins": 0,
@@ -363,7 +353,7 @@
       "nationality": ""
     },
     {
-      "position": 4,
+      "position": 2,
       "name": "Mike Conway",
       "points": 97.0,
       "wins": 0,
@@ -373,7 +363,7 @@
       "nationality": ""
     },
     {
-      "position": 5,
+      "position": 2,
       "name": "Kamui Kobayashi",
       "points": 97.0,
       "wins": 0,
@@ -383,7 +373,7 @@
       "nationality": ""
     },
     {
-      "position": 6,
+      "position": 2,
       "name": "Nyck de Vries",
       "points": 97.0,
       "wins": 0,
@@ -393,7 +383,7 @@
       "nationality": ""
     },
     {
-      "position": 7,
+      "position": 3,
       "name": "Kevin Magnussen",
       "points": 85.0,
       "wins": 0,
@@ -403,7 +393,7 @@
       "nationality": ""
     },
     {
-      "position": 8,
+      "position": 3,
       "name": "Raffaele Marciello",
       "points": 85.0,
       "wins": 0,
@@ -413,7 +403,7 @@
       "nationality": ""
     },
     {
-      "position": 9,
+      "position": 4,
       "name": "Earl Bamber",
       "points": 81.0,
       "wins": 0,
@@ -423,7 +413,7 @@
       "nationality": ""
     },
     {
-      "position": 10,
+      "position": 4,
       "name": "Sébastien Bourdais",
       "points": 81.0,
       "wins": 0,
@@ -433,7 +423,7 @@
       "nationality": ""
     },
     {
-      "position": 11,
+      "position": 5,
       "name": "Robin Frijns",
       "points": 81.0,
       "wins": 0,
@@ -443,7 +433,7 @@
       "nationality": ""
     },
     {
-      "position": 12,
+      "position": 5,
       "name": "René Rast",
       "points": 81.0,
       "wins": 0,
@@ -453,7 +443,7 @@
       "nationality": ""
     },
     {
-      "position": 13,
+      "position": 6,
       "name": "Dries Vanthoor",
       "points": 79.0,
       "wins": 0,
@@ -463,7 +453,7 @@
       "nationality": ""
     },
     {
-      "position": 14,
+      "position": 7,
       "name": "Jack Aitken",
       "points": 77.0,
       "wins": 0,
@@ -473,7 +463,7 @@
       "nationality": ""
     },
     {
-      "position": 15,
+      "position": 8,
       "name": "James Calado",
       "points": 74.0,
       "wins": 0,
@@ -483,7 +473,7 @@
       "nationality": ""
     },
     {
-      "position": 16,
+      "position": 8,
       "name": "Antonio Giovinazzi",
       "points": 74.0,
       "wins": 0,
@@ -493,7 +483,7 @@
       "nationality": ""
     },
     {
-      "position": 17,
+      "position": 8,
       "name": "Alessandro Pier Guidi",
       "points": 74.0,
       "wins": 0,
@@ -503,7 +493,7 @@
       "nationality": ""
     },
     {
-      "position": 18,
+      "position": 9,
       "name": "Antonio Fuoco",
       "points": 72.0,
       "wins": 0,
@@ -513,7 +503,7 @@
       "nationality": ""
     },
     {
-      "position": 19,
+      "position": 9,
       "name": "Miguel Molina",
       "points": 72.0,
       "wins": 0,
@@ -523,7 +513,7 @@
       "nationality": ""
     },
     {
-      "position": 20,
+      "position": 9,
       "name": "Nicklas Nielsen",
       "points": 72.0,
       "wins": 0,
@@ -533,7 +523,7 @@
       "nationality": ""
     },
     {
-      "position": 21,
+      "position": 10,
       "name": "Sheldon van der Linde",
       "points": 71.0,
       "wins": 0,
@@ -543,7 +533,7 @@
       "nationality": ""
     },
     {
-      "position": 22,
+      "position": 11,
       "name": "Norman Nato",
       "points": 58.0,
       "wins": 0,
@@ -553,7 +543,7 @@
       "nationality": ""
     },
     {
-      "position": 23,
+      "position": 11,
       "name": "Will Stevens",
       "points": 58.0,
       "wins": 0,
@@ -563,7 +553,7 @@
       "nationality": ""
     },
     {
-      "position": 24,
+      "position": 12,
       "name": "Ferdinand Habsburg",
       "points": 57.0,
       "wins": 0,
@@ -573,7 +563,7 @@
       "nationality": ""
     },
     {
-      "position": 25,
+      "position": 12,
       "name": "Charles Milesi",
       "points": 57.0,
       "wins": 0,
@@ -583,7 +573,7 @@
       "nationality": ""
     },
     {
-      "position": 26,
+      "position": 13,
       "name": "Victor Martins",
       "points": 54.0,
       "wins": 0,
@@ -593,7 +583,7 @@
       "nationality": ""
     },
     {
-      "position": 27,
+      "position": 13,
       "name": "Jules Gounon",
       "points": 54.0,
       "wins": 0,
@@ -603,7 +593,7 @@
       "nationality": ""
     },
     {
-      "position": 28,
+      "position": 14,
       "name": "Phil Hanson",
       "points": 49.0,
       "wins": 0,
@@ -613,7 +603,7 @@
       "nationality": ""
     },
     {
-      "position": 29,
+      "position": 14,
       "name": "Robert Kubica",
       "points": 49.0,
       "wins": 0,
@@ -623,7 +613,7 @@
       "nationality": ""
     },
     {
-      "position": 30,
+      "position": 14,
       "name": "Yifei Ye",
       "points": 49.0,
       "wins": 0,
@@ -633,7 +623,7 @@
       "nationality": ""
     },
     {
-      "position": 31,
+      "position": 15,
       "name": "António Félix da Costa",
       "points": 44.0,
       "wins": 0,
@@ -643,7 +633,7 @@
       "nationality": ""
     },
     {
-      "position": 32,
+      "position": 16,
       "name": "Tom Gamble",
       "points": 42.0,
       "wins": 0,
@@ -653,7 +643,7 @@
       "nationality": ""
     },
     {
-      "position": 33,
+      "position": 16,
       "name": "Harry Tincknell",
       "points": 42.0,
       "wins": 0,
@@ -663,7 +653,7 @@
       "nationality": ""
     },
     {
-      "position": 34,
+      "position": 17,
       "name": "Louis Delétraz",
       "points": 26.0,
       "wins": 0,
@@ -673,7 +663,7 @@
       "nationality": ""
     },
     {
-      "position": 35,
+      "position": 18,
       "name": "Loïc Duval",
       "points": 24.0,
       "wins": 0,
@@ -683,7 +673,7 @@
       "nationality": ""
     },
     {
-      "position": 36,
+      "position": 18,
       "name": "Malthe Jakobsen",
       "points": 24.0,
       "wins": 0,
@@ -693,7 +683,7 @@
       "nationality": ""
     },
     {
-      "position": 37,
+      "position": 18,
       "name": "Théo Pourchaire",
       "points": 24.0,
       "wins": 0,
@@ -703,7 +693,7 @@
       "nationality": ""
     },
     {
-      "position": 38,
+      "position": 19,
       "name": "Frédéric Makowiecki",
       "points": 14.0,
       "wins": 0,
@@ -713,7 +703,7 @@
       "nationality": ""
     },
     {
-      "position": 39,
+      "position": 20,
       "name": "Pipo Derani",
       "points": 11.0,
       "wins": 0,
@@ -723,7 +713,7 @@
       "nationality": ""
     },
     {
-      "position": 40,
+      "position": 20,
       "name": "Mathys Jaubert",
       "points": 11.0,
       "wins": 0,
@@ -733,7 +723,7 @@
       "nationality": ""
     },
     {
-      "position": 41,
+      "position": 20,
       "name": "André Lotterer",
       "points": 11.0,
       "wins": 0,
@@ -743,7 +733,7 @@
       "nationality": ""
     },
     {
-      "position": 42,
+      "position": 21,
       "name": "Nick Cassidy",
       "points": 10.0,
       "wins": 0,
@@ -753,7 +743,7 @@
       "nationality": ""
     },
     {
-      "position": 43,
+      "position": 21,
       "name": "Paul di Resta",
       "points": 10.0,
       "wins": 0,
@@ -763,7 +753,7 @@
       "nationality": ""
     },
     {
-      "position": 44,
+      "position": 22,
       "name": "Alex Lynn",
       "points": 8.0,
       "wins": 0,
@@ -773,7 +763,7 @@
       "nationality": ""
     },
     {
-      "position": 45,
+      "position": 23,
       "name": "Ross Gunn",
       "points": 8.0,
       "wins": 0,
@@ -783,7 +773,7 @@
       "nationality": ""
     },
     {
-      "position": 46,
+      "position": 24,
       "name": "Stoffel Vandoorne",
       "points": 6.0,
       "wins": 0,
@@ -793,7 +783,7 @@
       "nationality": ""
     },
     {
-      "position": 47,
+      "position": 25,
       "name": "Alex Riberas",
       "points": 6.0,
       "wins": 0,
@@ -803,7 +793,7 @@
       "nationality": ""
     },
     {
-      "position": 48,
+      "position": 25,
       "name": "Marco Sørensen",
       "points": 6.0,
       "wins": 0,
@@ -813,7 +803,7 @@
       "nationality": ""
     },
     {
-      "position": 49,
+      "position": 26,
       "name": "Alex Quinn",
       "points": 4.0,
       "wins": 0,
@@ -823,7 +813,7 @@
       "nationality": ""
     },
     {
-      "position": 50,
+      "position": 27,
       "name": "Ricky Taylor",
       "points": 2.0,
       "wins": 0,
@@ -833,7 +823,7 @@
       "nationality": ""
     },
     {
-      "position": 51,
+      "position": 28,
       "name": "Paul-Loup Chatin",
       "points": 0.0,
       "wins": 0,
@@ -843,7 +833,7 @@
       "nationality": ""
     },
     {
-      "position": 52,
+      "position": 28,
       "name": "Mathieu Jaminet",
       "points": 0.0,
       "wins": 0,
@@ -853,7 +843,7 @@
       "nationality": ""
     },
     {
-      "position": 53,
+      "position": 28,
       "name": "Daniel Juncadella",
       "points": 0.0,
       "wins": 0,
@@ -863,7 +853,7 @@
       "nationality": ""
     },
     {
-      "position": 54,
+      "position": 29,
       "name": "Roman De Angelis",
       "points": 0.0,
       "wins": 0,
@@ -877,7 +867,7 @@
     {
       "position": 1,
       "name": "Marc Márquez",
-      "points": 439.0,
+      "points": 459.0,
       "wins": 0,
       "category": "MOTOGP",
       "isDriver": true,
@@ -886,8 +876,8 @@
     },
     {
       "position": 2,
-      "name": "Jorge Martín",
-      "points": 396.0,
+      "name": "Marco Bezzecchi",
+      "points": 419.0,
       "wins": 0,
       "category": "MOTOGP",
       "isDriver": true,
@@ -896,8 +886,8 @@
     },
     {
       "position": 3,
-      "name": "Marco Bezzecchi",
-      "points": 394.0,
+      "name": "Jorge Martín",
+      "points": 416.0,
       "wins": 0,
       "category": "MOTOGP",
       "isDriver": true,
@@ -907,7 +897,7 @@
     {
       "position": 4,
       "name": "Pedro Acosta",
-      "points": 315.0,
+      "points": 334.0,
       "wins": 0,
       "category": "MOTOGP",
       "isDriver": true,
@@ -917,7 +907,7 @@
     {
       "position": 5,
       "name": "Ai Ogura",
-      "points": 309.0,
+      "points": 325.0,
       "wins": 0,
       "category": "MOTOGP",
       "isDriver": true,
@@ -926,8 +916,8 @@
     },
     {
       "position": 6,
-      "name": "Fabio Di Giannantonio",
-      "points": 298.0,
+      "name": "Raúl Fernández",
+      "points": 308.0,
       "wins": 0,
       "category": "MOTOGP",
       "isDriver": true,
@@ -936,8 +926,8 @@
     },
     {
       "position": 7,
-      "name": "Raúl Fernández",
-      "points": 283.0,
+      "name": "Fabio Di Giannantonio",
+      "points": 308.0,
       "wins": 0,
       "category": "MOTOGP",
       "isDriver": true,
@@ -947,7 +937,7 @@
     {
       "position": 8,
       "name": "Álex Márquez",
-      "points": 204.0,
+      "points": 208.0,
       "wins": 0,
       "category": "MOTOGP",
       "isDriver": true,
@@ -967,7 +957,7 @@
     {
       "position": 10,
       "name": "Enea Bastianini",
-      "points": 152.0,
+      "points": 167.0,
       "wins": 0,
       "category": "MOTOGP",
       "isDriver": true,
@@ -977,7 +967,7 @@
     {
       "position": 11,
       "name": "Fermín Aldeguer",
-      "points": 139.0,
+      "points": 148.0,
       "wins": 0,
       "category": "MOTOGP",
       "isDriver": true,
@@ -987,7 +977,7 @@
     {
       "position": 12,
       "name": "Brad Binder",
-      "points": 127.0,
+      "points": 129.0,
       "wins": 0,
       "category": "MOTOGP",
       "isDriver": true,
@@ -997,7 +987,7 @@
     {
       "position": 13,
       "name": "Luca Marini",
-      "points": 124.0,
+      "points": 125.0,
       "wins": 0,
       "category": "MOTOGP",
       "isDriver": true,
@@ -1007,7 +997,7 @@
     {
       "position": 14,
       "name": "Fabio Quartararo",
-      "points": 85.0,
+      "points": 87.0,
       "wins": 0,
       "category": "MOTOGP",
       "isDriver": true,
@@ -1017,7 +1007,7 @@
     {
       "position": 15,
       "name": "Diogo Moreira",
-      "points": 78.0,
+      "points": 82.0,
       "wins": 0,
       "category": "MOTOGP",
       "isDriver": true,
@@ -1037,7 +1027,7 @@
     {
       "position": 17,
       "name": "Johann Zarco",
-      "points": 63.0,
+      "points": 66.0,
       "wins": 0,
       "category": "MOTOGP",
       "isDriver": true,
@@ -1046,8 +1036,8 @@
     },
     {
       "position": 18,
-      "name": "Jack Miller",
-      "points": 34.0,
+      "name": "Joan Mir",
+      "points": 39.0,
       "wins": 0,
       "category": "MOTOGP",
       "isDriver": true,
@@ -1056,8 +1046,8 @@
     },
     {
       "position": 19,
-      "name": "Joan Mir",
-      "points": 33.0,
+      "name": "Jack Miller",
+      "points": 34.0,
       "wins": 0,
       "category": "MOTOGP",
       "isDriver": true,
@@ -1086,16 +1076,6 @@
     },
     {
       "position": 22,
-      "name": "Ducati Lenovo Team",
-      "points": 0.0,
-      "wins": 0,
-      "category": "MOTOGP",
-      "isDriver": true,
-      "teamName": "",
-      "nationality": ""
-    },
-    {
-      "position": 23,
       "name": "Toprak Razgatlıoğlu",
       "points": 18.0,
       "wins": 0,
@@ -1105,9 +1085,19 @@
       "nationality": ""
     },
     {
-      "position": 24,
+      "position": 23,
       "name": "Maverick Viñales",
       "points": 17.0,
+      "wins": 0,
+      "category": "MOTOGP",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 24,
+      "name": "Pol Espargaró",
+      "points": 11.0,
       "wins": 0,
       "category": "MOTOGP",
       "isDriver": true,
@@ -1126,26 +1116,6 @@
     },
     {
       "position": 26,
-      "name": "Prima Pramac Yamaha MotoGP",
-      "points": 0.0,
-      "wins": 0,
-      "category": "MOTOGP",
-      "isDriver": true,
-      "teamName": "",
-      "nationality": ""
-    },
-    {
-      "position": 27,
-      "name": "Pol Espargaró",
-      "points": 5.0,
-      "wins": 0,
-      "category": "MOTOGP",
-      "isDriver": true,
-      "teamName": "",
-      "nationality": ""
-    },
-    {
-      "position": 28,
       "name": "Somkiat Chantra",
       "points": 3.0,
       "wins": 0,
@@ -1155,7 +1125,7 @@
       "nationality": ""
     },
     {
-      "position": 29,
+      "position": 27,
       "name": "Takaaki Nakagami",
       "points": 3.0,
       "wins": 0,
@@ -1165,17 +1135,7 @@
       "nationality": ""
     },
     {
-      "position": 30,
-      "name": "Honda HRC",
-      "points": 0.0,
-      "wins": 0,
-      "category": "MOTOGP",
-      "isDriver": true,
-      "teamName": "",
-      "nationality": ""
-    },
-    {
-      "position": 31,
+      "position": 28,
       "name": "Jake Dixon",
       "points": 2.0,
       "wins": 0,
@@ -1185,7 +1145,7 @@
       "nationality": ""
     },
     {
-      "position": 32,
+      "position": 29,
       "name": "Cal Crutchlow",
       "points": 0.0,
       "wins": 0,
@@ -1195,7 +1155,7 @@
       "nationality": ""
     },
     {
-      "position": 33,
+      "position": 30,
       "name": "Jonas Folger",
       "points": 0.0,
       "wins": 0,
@@ -1205,7 +1165,7 @@
       "nationality": ""
     },
     {
-      "position": 34,
+      "position": 31,
       "name": "Lorenzo Savadori",
       "points": 0.0,
       "wins": 0,
@@ -1215,17 +1175,7 @@
       "nationality": ""
     },
     {
-      "position": 35,
-      "name": "SuperFile Trackhouse MotoGP Team",
-      "points": 0.0,
-      "wins": 0,
-      "category": "MOTOGP",
-      "isDriver": true,
-      "teamName": "",
-      "nationality": ""
-    },
-    {
-      "position": 36,
+      "position": 32,
       "name": "Michele Pirro",
       "points": 0.0,
       "wins": 0,
@@ -1235,7 +1185,7 @@
       "nationality": ""
     },
     {
-      "position": 37,
+      "position": 33,
       "name": "Aleix Espargaró",
       "points": 0.0,
       "wins": 0,
@@ -1243,13 +1193,415 @@
       "isDriver": true,
       "teamName": "",
       "nationality": ""
+    }
+  ],
+  "NASCAR": [
+    {
+      "position": 1,
+      "name": "Kyle Larson",
+      "points": 2501.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 2,
+      "name": "Christopher Bell",
+      "points": 2452.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 3,
+      "name": "Denny Hamlin",
+      "points": 2445.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 4,
+      "name": "Ryan Blaney",
+      "points": 2407.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 5,
+      "name": "Tyler Reddick",
+      "points": 2397.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 6,
+      "name": "Chase Briscoe",
+      "points": 2386.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 7,
+      "name": "Joey Logano",
+      "points": 2386.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 8,
+      "name": "William Byron",
+      "points": 2344.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 9,
+      "name": "Ty Gibbs",
+      "points": 2335.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 10,
+      "name": "Austin Cindric",
+      "points": 2306.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 11,
+      "name": "Bubba Wallace",
+      "points": 2293.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 12,
+      "name": "Chase Elliott",
+      "points": 2287.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 13,
+      "name": "Daniel Suárez",
+      "points": 2243.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 14,
+      "name": "Carson Hocevar",
+      "points": 2234.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 15,
+      "name": "Ryan Preece",
+      "points": 2226.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 16,
+      "name": "Chris Buescher",
+      "points": 2212.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 17,
+      "name": "Shane van Gisbergen",
+      "points": 774.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 18,
+      "name": "Ross Chastain",
+      "points": 752.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 19,
+      "name": "Brad Keselowski",
+      "points": 723.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 20,
+      "name": "Michael McDowell",
+      "points": 691.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 21,
+      "name": "Todd Gilliland",
+      "points": 656.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 22,
+      "name": "Josh Berry",
+      "points": 651.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 23,
+      "name": "Erik Jones",
+      "points": 643.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 24,
+      "name": "Austin Dillon",
+      "points": 607.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 25,
+      "name": "A. J. Allmendinger",
+      "points": 606.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 26,
+      "name": "Alex Bowman",
+      "points": 594.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 27,
+      "name": "Zane Smith",
+      "points": 584.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 28,
+      "name": "Ricky Stenhouse Jr.",
+      "points": 527.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 29,
+      "name": "John Hunter Nemechek",
+      "points": 517.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 30,
+      "name": "Riley Herbst",
+      "points": 495.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 31,
+      "name": "Noah Gragson",
+      "points": 486.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 32,
+      "name": "Cole Custer",
+      "points": 450.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 33,
+      "name": "Connor Zilisch (R)",
+      "points": 410.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 34,
+      "name": "Ty Dillon",
+      "points": 395.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 35,
+      "name": "Cody Ware",
+      "points": 264.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 36,
+      "name": "Kyle Busch",
+      "points": 217.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 37,
+      "name": "Casey Mears",
+      "points": 15.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
     },
     {
       "position": 38,
-      "name": "Source:",
-      "points": 0.0,
+      "name": "Kevin Magnussen",
+      "points": 11.0,
       "wins": 0,
-      "category": "MOTOGP",
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 39,
+      "name": "Jimmie Johnson",
+      "points": 9.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 40,
+      "name": "Katherine Legge",
+      "points": 8.0,
+      "wins": 0,
+      "category": "NASCAR",
+      "isDriver": true,
+      "teamName": "",
+      "nationality": ""
+    },
+    {
+      "position": 41,
+      "name": "B. J. McLeod",
+      "points": 8.0,
+      "wins": 0,
+      "category": "NASCAR",
       "isDriver": true,
       "teamName": "",
       "nationality": ""
@@ -1259,7 +1611,7 @@
     {
       "position": 1,
       "name": "Álex Palou",
-      "points": 0.0,
+      "points": 631.0,
       "wins": 0,
       "category": "INDYCAR",
       "isDriver": true,
@@ -1468,7 +1820,7 @@
     },
     {
       "position": 22,
-      "name": "Dennis Hauger       RY",
+      "name": "Dennis Hauger RY",
       "points": 228.0,
       "wins": 0,
       "category": "INDYCAR",
@@ -1478,7 +1830,7 @@
     },
     {
       "position": 23,
-      "name": "Mick Schumacher       R",
+      "name": "Mick Schumacher R",
       "points": 213.0,
       "wins": 0,
       "category": "INDYCAR",
@@ -1488,7 +1840,7 @@
     },
     {
       "position": 24,
-      "name": "Caio Collet       R",
+      "name": "Caio Collet R",
       "points": 203.0,
       "wins": 0,
       "category": "INDYCAR",

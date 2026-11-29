@@ -2,7 +2,7 @@
   {
     "id": "wrc-2026-1",
     "category": "WRC",
-    "name": "Rally dee Monte-Carlo",
+    "name": "Rallye Monte-Carlo",
     "circuit": "Monaco",
     "country": "",
     "countryCode": "",
@@ -10,7 +10,8 @@
     "round": 1,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wrc-2026-2",
@@ -23,7 +24,8 @@
     "round": 2,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wrc-2026-3",
@@ -36,7 +38,8 @@
     "round": 3,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wrc-2026-4",
@@ -49,7 +52,8 @@
     "round": 4,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wrc-2026-5",
@@ -62,7 +66,8 @@
     "round": 5,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wrc-2026-6",
@@ -75,7 +80,8 @@
     "round": 6,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wrc-2026-7",
@@ -88,7 +94,8 @@
     "round": 7,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wrc-2026-8",
@@ -101,7 +108,8 @@
     "round": 8,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wrc-2026-9",
@@ -114,7 +122,8 @@
     "round": 9,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wrc-2026-10",
@@ -127,12 +136,13 @@
     "round": 10,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wrc-2026-11",
     "category": "WRC",
-    "name": "Rally del Paraguay",
+    "name": "Rally de del Paraguay",
     "circuit": "Encarnacion",
     "country": "Paraguay",
     "countryCode": "",
@@ -140,7 +150,8 @@
     "round": 11,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wrc-2026-12",
@@ -153,7 +164,8 @@
     "round": 12,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wrc-2026-13",
@@ -166,7 +178,8 @@
     "round": 13,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wec-2026-1",
@@ -179,7 +192,8 @@
     "round": 1,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wec-2026-2",
@@ -192,7 +206,8 @@
     "round": 2,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wec-2026-3",
@@ -205,7 +220,8 @@
     "round": 3,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wec-2026-4",
@@ -218,7 +234,8 @@
     "round": 4,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wec-2026-5",
@@ -231,7 +248,8 @@
     "round": 5,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wec-2026-6",
@@ -244,7 +262,8 @@
     "round": 6,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wec-2026-7",
@@ -257,7 +276,8 @@
     "round": 7,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "wec-2026-8",
@@ -270,7 +290,8 @@
     "round": 8,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-1",
@@ -283,7 +304,8 @@
     "round": 1,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-2",
@@ -296,7 +318,8 @@
     "round": 2,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-3",
@@ -309,7 +332,8 @@
     "round": 3,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-4",
@@ -322,7 +346,8 @@
     "round": 4,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-5",
@@ -335,7 +360,8 @@
     "round": 5,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-6",
@@ -348,7 +374,8 @@
     "round": 6,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-7",
@@ -361,7 +388,8 @@
     "round": 7,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-8",
@@ -374,7 +402,8 @@
     "round": 8,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-9",
@@ -387,7 +416,8 @@
     "round": 9,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-10",
@@ -400,7 +430,8 @@
     "round": 10,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-11",
@@ -413,7 +444,8 @@
     "round": 11,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-12",
@@ -426,7 +458,8 @@
     "round": 12,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-13",
@@ -439,7 +472,8 @@
     "round": 13,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-14",
@@ -452,7 +486,8 @@
     "round": 14,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-15",
@@ -465,7 +500,8 @@
     "round": 15,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-16",
@@ -478,7 +514,8 @@
     "round": 16,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-17",
@@ -491,7 +528,8 @@
     "round": 17,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-18",
@@ -504,7 +542,8 @@
     "round": 18,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-19",
@@ -517,7 +556,8 @@
     "round": 19,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-20",
@@ -530,7 +570,8 @@
     "round": 20,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-21",
@@ -543,7 +584,8 @@
     "round": 21,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "motogp-2026-22",
@@ -556,7 +598,8 @@
     "round": 22,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-1",
@@ -569,7 +612,8 @@
     "round": 1,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-2",
@@ -582,7 +626,8 @@
     "round": 2,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-3",
@@ -595,7 +640,8 @@
     "round": 3,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-4",
@@ -608,7 +654,8 @@
     "round": 4,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-5",
@@ -621,7 +668,8 @@
     "round": 5,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-6",
@@ -634,7 +682,8 @@
     "round": 6,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-7",
@@ -647,7 +696,8 @@
     "round": 7,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-8",
@@ -660,7 +710,8 @@
     "round": 8,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-9",
@@ -673,7 +724,8 @@
     "round": 9,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-10",
@@ -686,7 +738,8 @@
     "round": 10,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-11",
@@ -699,7 +752,8 @@
     "round": 11,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-12",
@@ -712,7 +766,8 @@
     "round": 12,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-13",
@@ -725,7 +780,8 @@
     "round": 13,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-14",
@@ -738,7 +794,8 @@
     "round": 14,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-15",
@@ -751,7 +808,8 @@
     "round": 15,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-16",
@@ -764,7 +822,8 @@
     "round": 16,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-17",
@@ -777,7 +836,8 @@
     "round": 17,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-18",
@@ -790,7 +850,8 @@
     "round": 18,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-19",
@@ -803,7 +864,8 @@
     "round": 19,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-20",
@@ -816,7 +878,8 @@
     "round": 20,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-21",
@@ -829,7 +892,8 @@
     "round": 21,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-22",
@@ -842,7 +906,8 @@
     "round": 22,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-23",
@@ -855,7 +920,8 @@
     "round": 23,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-24",
@@ -868,7 +934,8 @@
     "round": 24,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-25",
@@ -881,7 +948,8 @@
     "round": 25,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-26",
@@ -894,7 +962,8 @@
     "round": 26,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-27",
@@ -907,7 +976,8 @@
     "round": 27,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-28",
@@ -920,7 +990,8 @@
     "round": 28,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-29",
@@ -933,7 +1004,8 @@
     "round": 29,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-30",
@@ -946,7 +1018,8 @@
     "round": 30,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-31",
@@ -959,7 +1032,8 @@
     "round": 31,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-32",
@@ -972,7 +1046,8 @@
     "round": 32,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-33",
@@ -985,7 +1060,8 @@
     "round": 33,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-34",
@@ -998,7 +1074,8 @@
     "round": 34,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-35",
@@ -1011,7 +1088,8 @@
     "round": 35,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-36",
@@ -1024,7 +1102,8 @@
     "round": 36,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-37",
@@ -1037,7 +1116,8 @@
     "round": 37,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-38",
@@ -1050,7 +1130,8 @@
     "round": 38,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "nascar-2026-39",
@@ -1063,7 +1144,8 @@
     "round": 39,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "indycar-2026-1",
@@ -1076,7 +1158,8 @@
     "round": 1,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "indycar-2026-2",
@@ -1089,7 +1172,8 @@
     "round": 2,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "indycar-2026-3",
@@ -1102,7 +1186,8 @@
     "round": 3,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "indycar-2026-4",
@@ -1115,7 +1200,8 @@
     "round": 4,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "indycar-2026-5",
@@ -1128,7 +1214,8 @@
     "round": 5,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "indycar-2026-6",
@@ -1141,7 +1228,8 @@
     "round": 6,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "indycar-2026-7",
@@ -1154,7 +1242,8 @@
     "round": 7,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "indycar-2026-8",
@@ -1167,7 +1256,8 @@
     "round": 8,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "indycar-2026-9",
@@ -1180,7 +1270,8 @@
     "round": 9,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "indycar-2026-10",
@@ -1193,7 +1284,8 @@
     "round": 10,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "indycar-2026-11",
@@ -1206,7 +1298,8 @@
     "round": 11,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "indycar-2026-12",
@@ -1219,7 +1312,8 @@
     "round": 12,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "indycar-2026-13",
@@ -1232,7 +1326,8 @@
     "round": 13,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "indycar-2026-14",
@@ -1245,7 +1340,8 @@
     "round": 14,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "indycar-2026-15",
@@ -1258,7 +1354,8 @@
     "round": 15,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "indycar-2026-16",
@@ -1271,7 +1368,8 @@
     "round": 16,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "indycar-2026-17",
@@ -1284,7 +1382,8 @@
     "round": 17,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   },
   {
     "id": "indycar-2026-18",
@@ -1297,6 +1396,7 @@
     "round": 18,
     "season": 2026,
     "isCompleted": false,
-    "circuitId": ""
+    "circuitId": "",
+    "locality": ""
   }
 ]
